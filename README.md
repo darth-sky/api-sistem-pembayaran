@@ -29,18 +29,8 @@ Please clone this project and make sure to follow all instruction below:
 - Please import the collection in the postman, the file located in the directory `stuff/api_flask.postman_collection.json`
 
 ## Installation
-### Step 1: Clone the repository
-```
-git clone https://github.com/firmangel8/api_flask.git
-cd api_flask
-```
-or clone with:
-```
-git clone git@github.com:firmangel8/api_flask.git
-cd api_flask
-```
 
-### Step 2: Installation package
+### Step 1: Installation package
 - `pip install Flask`
 - `pip install flask_jwt_extended`
 - `pip install flask_bcrypt`
